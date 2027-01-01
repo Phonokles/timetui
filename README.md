@@ -1,7 +1,7 @@
 # timer-tui
  so this is one of my first tui apps 
  it is just a little cute timer whcih shows you how much time is left on smthing you waned to do f
-## how to start it
+![Screenshot](Screenshot_2026-12-30-224016.png)
 ## how to start it
 you need linux and pipx, then:
 
